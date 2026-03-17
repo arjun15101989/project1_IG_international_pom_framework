@@ -1,0 +1,1 @@
+{"uuid": "932baebe-4127-4133-88c8-fbabe8d04b1c", "children": ["d8f2313d-cd6e-4901-9a90-fe5710588dc5"], "befores": [{"name": "_artifacts_recorder", "status": "passed", "start": 1773565031637, "stop": 1773565031637}], "afters": [{"name": "_artifacts_recorder::0", "status": "passed", "start": 1773565057112, "stop": 1773565057112}], "start": 1773565031637, "stop": 1773565057112}
